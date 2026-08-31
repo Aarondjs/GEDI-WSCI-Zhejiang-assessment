@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article and this software archive."
+title: "Code for the inventory-based assessment of GEDI WSCI Fusion V2 in Zhejiang"
+type: software
+version: 1.0.0
+date-released: 2026-08-31
+authors:
+  - family-names: Dai
+    given-names: Jinsong
+  - family-names: Wu
+    given-names: Xiaonan
+  - family-names: Chen
+    given-names: Chao
+license: MIT
+abstract: >-
+  Python code for inventory metrics, quarterly GEDI WSCI Fusion V2 extraction,
+  spatially validated regression, model-block comparisons, robustness checks,
+  and deterministic figure generation. Restricted inventory observations and
+  exact plot locations are not included.

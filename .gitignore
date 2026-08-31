@@ -1,0 +1,36 @@
+# Restricted or derived data
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.gdb/
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.tif
+*.tiff
+*.vrt
+*.xlsx
+*.xls
+*.zip
+
+# Generated results and caches
+outputs/
+results/
+.gdal_pam/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
