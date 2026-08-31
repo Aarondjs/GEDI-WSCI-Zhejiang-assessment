@@ -1,0 +1,29 @@
+{
+  "scope": "Aggregate verification targets only; no plot-level observations are included.",
+  "primary_sample_n": 1129,
+  "primary_full_model": {
+    "adjusted_r2": 0.6606178550765656,
+    "spatial_cv_r2": 0.6259875659971692,
+    "spatial_cv_rmse": 0.1833257999317721
+  },
+  "nested_models": {
+    "terrain_spatial_only_spatial_cv_r2": 0.5704193433847868,
+    "full_minus_terrain_spatial_spatial_cv_r2": 0.0555682226123824
+  },
+  "quarter_consistency": {
+    "q2_q3_pearson_r": 0.9820710189125197
+  },
+  "repeated_geographic_partitions": {
+    "repetitions": 50,
+    "unique_partitions": 14,
+    "unique_partition_increment_r2_median": 0.05393450998410787,
+    "unique_partition_increment_r2_min": 0.0517755754496817,
+    "unique_partition_increment_r2_max": 0.05680977700416434,
+    "unique_partitions_with_positive_increment": 14
+  },
+  "estimator_sensitivity": {
+    "inverse_variance_wls_spatial_cv_r2": 0.6052359069772629,
+    "huber_spatial_cv_r2": 0.6269967380970514,
+    "alternative_tree_structure_spatial_cv_r2": 0.6261447764365161
+  }
+}
